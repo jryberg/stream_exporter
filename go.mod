@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/nxadm/tail v1.4.11
 	github.com/prometheus/client_golang v1.25.0
-	github.com/prometheus/common v0.73.1
+	github.com/prometheus/common v0.74.0
 	github.com/sirupsen/logrus v1.10.2
 	github.com/valyala/fasttemplate v1.2.2
 	golang.org/x/sys v0.49.0
